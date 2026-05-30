@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Workday AutoFill</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="../assets/icon.svg" alt="" class="logo" />
+      <div class="header-text">
+        <div class="header-row">
+          <h1>Workday AutoFill</h1>
+          <span class="badge">Demo</span>
+        </div>
+        <p class="subtitle">Upload a resume to load your profile</p>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="card">
+        <h2 class="section-title">Resume</h2>
+        <label for="resumeFile">PDF file</label>
+        <input type="file" id="resumeFile" accept="application/pdf" />
+        <p class="hint">Uses built-in sample data for demo purposes.</p>
+      </section>
+
+      <section class="card">
+        <h2 class="section-title">Workday</h2>
+        <button id="autofillBtn" class="btn btn-primary" disabled>Autofill This Page</button>
+        <button id="navigateBtn" class="btn btn-secondary" disabled>Fill &amp; Navigate Steps</button>
+      </section>
+
+      <div id="status" class="status" hidden></div>
+      <div id="profilePreview" class="profile-card" hidden></div>
+    </main>
+
+    <footer class="footer">
+      Workday pages only · Confirms before submit
+    </footer>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

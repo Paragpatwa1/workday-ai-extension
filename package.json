@@ -1,0 +1,6 @@
+{
+  "name": "workday-ai-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension MVP for Workday job application autofill",
+  "private": true
+}
